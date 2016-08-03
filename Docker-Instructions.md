@@ -11,10 +11,10 @@ First of all, pull the official Ubuntu 14.04 image from the docker hub. Run this
 Now run the image on host using the following command: <br />
 ``` root@host-PC:~$ docker run -t -i ubuntu:14.04 /bin/bash ```
 
-This connects to the terminal of the docker image where we can start installing required dependencies.
+This connects to the terminal of the docker container running the image where we can start installing required dependencies.
 
 ## Install Java 7
-Once inside the docker image, you can install JAVA using the following commands:
+Once inside the docker container, you can install JAVA using the following commands:
 ```
 root@c267f0980dff:/# sudo apt-get update  
 root@c267f0980dff:/# sudo apt-get install default-jre   
